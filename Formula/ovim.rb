@@ -10,21 +10,21 @@ class Ovim < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ovim-editor/ovim/releases/download/v1.14.0/ovim-v1.14.0-aarch64-apple-darwin.tar.gz"
-      sha256 "4f4651d36ec29bb4b79d9fa4722947cf75afb35d9feac50ece4cee34bbf22392"
+      url "https://github.com/ovim-editor/ovim/releases/download/v1.20.0/ovim-v1.20.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b4c1f87c3e84fb32435593da27de1ef87c90fad53e716d9a4b18133c9e4018f7"
     else
-      url "https://github.com/ovim-editor/ovim/releases/download/v1.14.0/ovim-v1.14.0-x86_64-apple-darwin.tar.gz"
-      sha256 "4055b26291ccc5f894ae0d4264013c977ad5f128c525511c528262c59b29c867"
+      url "https://github.com/ovim-editor/ovim/releases/download/v1.20.0/ovim-v1.20.0-x86_64-apple-darwin.tar.gz"
+      sha256 "03bc8bb6bcf5081b48d6af19c12bb64d0f48f7e3e688791adf13370e9aaafa43"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ovim-editor/ovim/releases/download/v1.14.0/ovim-v1.14.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5418f5a6bd61a22eba11f9afa3547a79e9d98aa7094534e255dadc3b4ea1b1f3"
+      url "https://github.com/ovim-editor/ovim/releases/download/v1.20.0/ovim-v1.20.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bc85b37550b63a1cbb484b4ac0048cb03a73bd27f7a4193f4676d94c7efde53d"
     else
-      url "https://github.com/ovim-editor/ovim/releases/download/v1.14.0/ovim-v1.14.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "794077c45ce5806bd3ce59b3958087b95c5c57b4626a8a350cdbdc24ff4114cb"
+      url "https://github.com/ovim-editor/ovim/releases/download/v1.20.0/ovim-v1.20.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "93cd38a2737b0d50f46050d6ec66589e0686d34a0a8fe1d4b6c3035b4d1bf9cd"
     end
   end
 
