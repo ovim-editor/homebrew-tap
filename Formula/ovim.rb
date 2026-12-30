@@ -1,8 +1,8 @@
 class Ovim < Formula
   desc "Fast terminal editor with Vim keybindings, Lua, LSP, and AI"
   homepage "https://github.com/ovim-editor/ovim"
-  url "https://github.com/ovim-editor/ovim/archive/refs/tags/v1.22.1.tar.gz"
-  sha256 "762083590d7ff454bd383f0614bd08b8e74781c302f2a69f4f068378f2ae328d"
+  url "https://github.com/ovim-editor/ovim/archive/refs/tags/v1.23.0.tar.gz"
+  sha256 "9c2b9c12ce436d33e31d1924e81d534a2724183d7833b0f561fd81ed222150a6"
   license "MIT"
   head "https://github.com/ovim-editor/ovim.git", branch: "main"
 
